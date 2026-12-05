@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- গেমের নাম ঠিক হলে শুধু এই লাইনটা বদলালেই অ্যাপের নাম বদলে যাবে -->
+    <string name="app_name">Last Zone 3D</string>
+</resources>
